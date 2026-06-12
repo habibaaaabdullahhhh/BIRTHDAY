@@ -1,0 +1,686 @@
+
+html {
+    font-size: 16px;
+}
+body{
+	background:linear-gradient(135deg,#fdeef1,#f7d9e0,#f7c8d3);
+	color:#2b2b2b;
+	overflow-x:hidden;
+	 font-size: 16px;
+}
+
+.twinkle{
+	position:fixed;
+	top:0;
+	left:0;
+	width:100%;
+	height:100%;
+	background:radial-gradient(circle,rgba(255,255,255,0.9) 1px, transparent 2px);
+	background-size:60px 60px;
+	animation:moveStars 20s linear infinite;
+	z-index:-1;
+	
+}
+@keyframes fadeInOut{
+    0%{opacity:0;}
+	20%{opacity:1;}
+	80%{opacity:1;}
+	100%{opacity:0;}
+}
+
+.opening{
+	min-height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+	padding:20px;
+}
+
+.first-message,
+.second-message{
+	width:100%;
+	max-width:900px;
+	text-align:center;	
+	color:white;
+	
+	
+	
+	
+}
+.second-message{
+	display:none;
+	opacity:0;
+	max-width:850px;
+	transition:opacity 1.8s ease;
+	text-align:center;
+	
+}
+.second-message h2{
+	font-size:2rem;
+	line-height:1.6;
+	font-weight:500;
+	text-align:center;
+
+}
+#subText
+{
+	margin-top:35px;
+	padding:14px 35px;
+	color:#7a6b73;
+	cursor:pointer;
+	font-size:0.8rem;
+	backdrop-filter:blur(10px);
+	transition:0.4s;
+	
+}
+#journeyBtn:hover{
+	transform: translateY(-5px);
+	background:rgba(255,255,255,0.15);
+	box-shadow:0 10px 30px rgba(255,255,255,0.1);
+	color:#b23a6f;
+	
+	
+}
+.story-section{
+	min-height:100vh;
+	display:flex;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+	padding:40px;
+}
+.story-section h3{
+	font-size:2rem;
+	margin-bottom:40px;
+	color:white;
+	
+}
+.cards a{
+	text-decoration:none;
+	color:white;
+}
+.cards{
+	display:flex;
+	gap:20px;
+	flex-wrap:wrap;
+	justify-content:center;
+}
+.card{
+	width:220px;
+	height:140px;
+	border-radius:20px;
+	background:rgba(255,255,255,0.05);
+	border:1px solid rgba(255,255,255,0.1);
+	display:flex;
+	flex-direction: column;
+	justify-content:center;
+	align-items:center;
+	cursor:pointer;
+	transition:0.4s;
+	backdrop-filter:blur(8px);
+}
+.card span{
+	margin-top:10px;
+	font-size:1rem;
+	color:white;
+}
+.card:hover{
+	transform:translateY(-10px) scale(1.05);
+	background:rgba(255,255,255,0.1);
+	box-shadow:0 10px 40px rgba(255,255,255,0.08);
+	color:#b23a6f;
+	
+}
+#journeyBtn{
+	margin-top:35px;
+	padding:14px 35px;
+	border-radius:40px;
+	border:1px solid rgba(255,255,255,0.2);
+	background:rgba(255,255,255,0.08);
+	color:white;
+	cursor:pointer;
+	font-size:1rem;
+	backdrop-filter:blur(10px);
+	transition:0.4s;
+}
+@keyframes moveStars{
+	from{
+		background-position:0 0;
+	}
+	to{
+		background-position:300px 300px;
+	}
+}
+.first-message{
+	opacity:0;
+	transition:opacity 1.5s ease;
+}
+.story-section{
+	display:none;
+	min-height:100vh;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+	padding:40px;
+}
+#why-you-matter{
+min-height:100vh;
+padding:100px 20px;
+text-align:center;
+color:white;
+}
+
+#why-you-matter h2{
+font-size:3rem;
+margin-bottom:15px;
+	color:white;
+
+}
+
+.subtitle{
+font-size:1.1rem;
+	color:#b23a6f;
+margin-bottom:60px;
+}
+
+.reasons-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+max-width:1200px;
+margin:auto;
+}
+
+.reason-card{
+width:260px;
+height:180px;
+position:relative;
+cursor:pointer;
+transform-style:preserve-3d;
+transition:transform 0.8s ease;
+}
+
+.reason-card.flipped{
+transform:rotateY(180deg);
+}
+
+.reason-front,
+.reason-back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+backface-visibility:hidden;
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.12);
+backdrop-filter:blur(10px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.reason-front{
+font-size:1.2rem;
+font-weight:500;
+}
+
+.reason-back{
+transform:rotateY(180deg);
+line-height:1.6;
+font-size:1rem;
+	color:white;
+
+}
+
+.reason-card:hover{
+transform:translateY(-8px);
+color:#b23a6f;
+}
+
+.reason-card.flipped:hover{
+transform:rotateY(180deg) translateY(-8px);
+
+}
+
+@media(max-width:768px){
+
+#why-you-matter h2{
+    font-size:2.3rem;
+}
+.reason-card{
+    width:220px;
+    height:170px;
+}
+
+}
+.next{
+	text-align:center;
+	margin-top:60px;
+	margin-left:30px;
+	
+}
+.next-btn
+{
+	display:inline-block;
+	padding:14px 30px;
+	
+	border-radius:30px;
+	text-decoration:none;
+	color:white;
+	background:rgba(255,255,255,0.08);
+	border:1px solid rgba(255,255,255,0.15);
+	backdrop-filter:blur(10px);
+	transition:0.3s;
+}
+.next-btn:hover
+{
+	transform:translateY(-5px);
+	background:rgba(255,255,255,0.15);
+	color:#b23a6f;
+	
+	
+	
+}
+.achievement-section
+{
+padding:80px 20px;
+text-align:center;	
+opacity:0;
+transition:1s ;
+}
+.achievement-section.show{
+	opacity:1;
+}
+.achievement-section h1
+{
+	font-size:3rem;
+	
+}
+.subtitle1
+{
+	color:#7a6b73;
+	margin-bottom:60px;
+	
+}
+.achievement-container
+{
+	display:flex;
+	justify-content:center;
+	flex-wrap:wrap;
+	gap:25px;
+}
+.intro-screen
+{
+	position:fixed;
+	top:0;
+	left:0;
+	width:100%;
+	height:100vh;
+	background:#cb8d95;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	z-index:999;
+	font-size:2.5rem;
+	letter-spacing:2px;
+	color:white;
+	animation:fadeOut 2.5s forward;
+	
+	
+}
+@keyframes fadeOut{
+	0%{opacity:1;}
+	70%{opacity:1;}
+	100%{opacity:0;
+	visibility:hidden;}
+
+}
+.achievement-card
+{
+	position:relative;
+	width:280px;
+	height:220px;
+	cursor:pointer;
+	transform-style:preserve-3d;
+	transition:
+	transform .8s,
+	opacity.8s;
+	opacity:0;
+	perspective:1000px;
+	color:white;
+}
+.achievement-card.show{
+	opacity:1;
+
+}
+.achievement-card.flipped
+{
+	transform:rotateY(180deg);
+}
+.intro-screen h1
+{
+	font-size:4rem;
+	letter-spacing:4px;
+	animation:glow 1.5s infinite alternate;
+	
+}
+@keyframes glow
+{ from{
+	text-shadow:
+	  0 0 10px rgba(255,255,255,0.5)
+     ,0 0 20px rgba(255,215,0,0.5);
+	 }
+to{
+		text-shadow:
+		            0 0 20px rgba(255,255,255,0.8)
+                   ,0 0 40px rgba(255,215,0,0.8),
+                    0 0 60px rgba(255,215,0,0.6);
+}
+}
+.front,
+.back
+{
+	position:absolute;
+	width:100%;
+	height:100%;
+	border-radius:20px;
+	display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+	box-sizing:border-box;
+    backface-visibility:hidden;
+    background:rgba(255,255,255,0.8);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+	flex-direction:column;
+}
+.front{
+	font-size:1.2rem;
+	font-weight:bold;
+}
+.back
+{
+	transform:rotateY(180deg);
+	line-height:1.7;
+}
+achievement-card.flipped:hover
+{
+	transform:rotateY(180deg)translateY(-8px);
+}
+.achievement-section
+{
+padding:80px 20px;
+text-align:center;	
+opacity:0;
+transition:1s ;
+}
+.achievement-section.show{
+	opacity:1;
+}
+.achievement-section h1
+{
+	font-size:3rem;
+	
+}
+.subtitle1
+{
+	
+	margin-bottom:60px;
+	
+}
+.achievement-container
+{
+	display:flex;
+	justify-content:center;
+	flex-wrap:wrap;
+	gap:25px;
+}
+.intro-screen
+{
+	position:fixed;
+	top:0;
+	left:0;
+	width:100%;
+	height:100vh;
+	background:#f7c8d3;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	z-index:999;
+	font-size:2.5rem;
+	letter-spacing:2px;
+	animation:fadeOut 2.5s forward;
+	
+	
+}
+@keyframes fadeOut{
+	0%{opacity:1;}
+	70%{opacity:1;}
+	100%{opacity:0;
+	visibility:hidden;}
+
+}
+.achievement-card
+{
+	position:relative;
+	width:280px;
+	height:220px;
+	cursor:pointer;
+	transform-style:preserve-3d;
+	transition:
+	transform .8s,
+	opacity .8s;
+	opacity:0;
+	perspective:1000px;
+}
+.achievement-card.show{
+	opacity:1;
+
+}
+.achievement-card.flipped
+{
+	transform:rotateY(180deg);
+}
+.intro-screen h1
+{
+	font-size:4rem;
+	letter-spacing:4px;
+	animation:glow 1.5s infinite alternate;
+	
+}
+@keyframes glow
+{ from{
+	text-shadow:
+	  0 0 10px rgba(255,255,255,0.5)
+     ,0 0 20px rgba(255,215,0,0.5);
+	 }
+to{
+		text-shadow:
+		            0 0 20px rgba(255,255,255,0.8)
+                   ,0 0 40px rgba(255,215,0,0.8),
+                    0 0 60px rgba(255,215,0,0.6);
+}
+}
+.front,
+.back
+{
+	position:absolute;
+	width:100%;
+	height:100%;
+	border-radius:20px;
+	display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+	box-sizing:border-box;
+    backface-visibility:hidden;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+	flex-direction:column;
+}
+.front:hover{
+	
+	color:#b23a6f;
+	
+}
+.ach
+{
+	color:white;
+}
+.back
+{
+	transform:rotateY(180deg);
+	line-height:1.7;
+}
+.achievement-card.flipped:hover
+{
+	transform:rotateY(180deg)translateY(-8px);
+}
+.next-btn1
+{
+	margin-top:30px;
+	padding:12px 25px;
+	cursor:pointer;
+	border-radius:30px;
+font-size:1rem;
+color:white;
+backdrop-filter:blur(10px);
+transition:0.3s;
+text-decoration:none;
+display:inline-block;
+	border:1px solid rgba(255,255,255,0.8);
+
+
+}
+.next-btn1:hover
+{
+	transform:translateY(-5px);
+	background:rgba(255,255,255,0.15);
+	color:#b23a6f;
+}
+/* =========================
+   GENERAL MOBILE FIXES
+========================= */
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ===== TEXT SIZES ===== */
+    .first-message,
+    .second-message h2 {
+        font-size: 1.2rem;
+        padding: 0 15px;
+    }
+
+    #why-you-matter h2 {
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .achievement-section h1 {
+        font-size: 2rem;
+    }
+
+    /* ===== BUTTONS ===== */
+    #journeyBtn,
+    .next-btn,
+    .next-btn1 {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+
+    /* ===== CARDS LAYOUT ===== */
+    .cards,
+    .achievement-container,
+    .reasons-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card,
+    .reason-card,
+    .achievement-card {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    /* ===== STORY SECTION FIX ===== */
+    .story-section {
+        padding: 20px;
+    }
+
+    /* ===== OPENING SECTION ===== */
+    .opening {
+        padding: 10px;
+    }
+}
+
+/* =========================
+   SMALL PHONES (extra fix)
+========================= */
+@media (max-width: 480px) {
+
+    .intro-screen h1 {
+        font-size: 2rem;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .first-message,
+    .second-message h2 {
+        font-size: 1rem;
+    }
+
+    .card span {
+        font-size: 0.9rem;
+    }
+
+    .reason-card {
+        height: 160px;
+    }
+
+    .achievement-card {
+        height: 200px;
+    }
+}
+@media (max-width: 768px) {
+
+    html {
+        font-size: 18px; /* 👈 بيكبر كل الكلام تلقائي */
+    }
+
+    body {
+        font-size: 18px;
+    }
+
+    .first-message,
+    .second-message h2,
+    .story-section h3,
+    #why-you-matter h2 {
+        font-size: 1.4rem;
+    }
+
+    .subtitle,
+    .subtitle1 {
+        font-size: 1.1rem;
+    }
+}
